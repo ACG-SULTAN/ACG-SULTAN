@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#151a3a"/>
+      <stop offset="1" stop-color="#2a1245"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+
+  <!-- Circuit lines -->
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round">
+    <path d="M820 60 H930 L960 90 H1060"/>
+    <path d="M820 260 H900 L930 230 H1010 L1040 200 H1110"/>
+    <path d="M1180 40 V110 L1150 140 V190"/>
+    <path d="M760 160 H800"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="1060" cy="90" r="5"/>
+    <circle cx="1110" cy="200" r="5"/>
+    <circle cx="1150" cy="190" r="5"/>
+    <circle cx="820" cy="60" r="4" fill="#a855f7"/>
+    <circle cx="820" cy="260" r="4" fill="#a855f7"/>
+  </g>
+
+  <!-- Speed gauge icon -->
+  <g transform="translate(1000 160)">
+    <circle r="74" fill="#0b1020" fill-opacity="0.6" stroke="url(#accent)" stroke-width="6"/>
+    <path d="M-52 22 A56 56 0 1 1 52 22" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-52 22 A56 56 0 0 1 40 -39" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="36" y2="-34" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <circle r="9" fill="#ffffff"/>
+    <text x="0" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" fill-opacity="0.8" letter-spacing="3">BOOST</text>
+  </g>
+
+  <!-- Text -->
+  <text x="80" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#22d3ee" letter-spacing="6">HI, I'M</text>
+  <text x="76" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="#ffffff" letter-spacing="2">AHMAD SULTAN</text>
+  <rect x="80" y="222" width="120" height="6" rx="3" fill="url(#accent)"/>
+  <text x="80" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#cbd5e1">Windows tools  ·  Gaming performance  ·  Elektro</text>
+</svg>
