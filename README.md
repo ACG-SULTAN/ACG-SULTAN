@@ -14,7 +14,7 @@ Free scripts that fix and speed up Windows 10 and 11. Each tool is one file you 
 
 | Tool | What it does |
 |---|---|
-| **GAME-BOOST** | One click: closes background apps and gives your game high priority |
+| **PC-PERFORMANCE** | One click: closes background apps and gives your game high priority |
 | **BSOD-Fix** | Finds out what caused your Blue Screen and helps fix it |
 | **FPS-Boost** | Windows tweaks for smoother gaming, with backup and undo |
 | **Max-Power** | Highest-performance power settings while plugged in |
